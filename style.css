@@ -1,0 +1,272 @@
+/* ===============================
+   TEMA ROSA + ROXO BEBÊ CAPRICHADO
+   =============================== */
+
+/* Fundo com glitter */
+.home-bg {
+    background: linear-gradient(135deg, #ffb3e6, #d5b3ff);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Moranguinho topo */
+.top-icon {
+    font-size: 45px;
+    opacity: 0.7;
+    margin-bottom: 10px;
+    filter: drop-shadow(0 0 10px #ff86c6);
+}
+
+/* Glitter animado */
+.glitter {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: url("https://i.imgur.com/gcQ6Yfc.png");
+    background-size: cover;
+    animation: glitterMove 6s linear infinite;
+    opacity: 0.3;
+    pointer-events: none;
+}
+
+@keyframes glitterMove {
+    from { transform: translateY(0); }
+    to { transform: translateY(-200px); }
+}
+
+/* ============================
+   LAYOUT — TEXTO E IMAGEM
+   ============================ */
+
+.home-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 120px;
+    width: 100%;
+    padding: 20px;
+}
+
+.right-side {
+    text-align: center;
+    max-width: 420px;
+}
+
+.left-side {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-img {
+    width: 420px;
+    border-radius: 30px;
+    box-shadow: 0 0 25px #ff9ec9;
+}
+
+/* =================================
+   TEXTOS
+   ================================= */
+
+.home-title {
+    font-size: 30px;
+    color: #8a4fff;
+    text-shadow: 0 0 12px #ffb3e6;
+}
+
+.home-sub {
+    margin-top: -10px;
+    color: #9448c9;
+    font-size: 20px;
+}
+
+.home-buttons {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.btn-home {
+    background: #ff99e6;
+    padding: 18px;
+    border-radius: 18px;
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+    box-shadow: 0 0 12px #ff69d4;
+    transition: .3s;
+}
+
+.btn-home:hover {
+    background: #ff66c4;
+    transform: scale(1.05);
+}
+
+/* ============================
+   CALCULADORA
+   ============================ */
+
+.calculator {
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(12px);
+    padding: 25px;
+    border-radius: 22px;
+    box-shadow: 0 0 25px rgba(255,180,255,0.5);
+    width: 350px;
+    margin: 40px auto;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #8a4fff;
+    text-shadow: 0 0 12px #ffb3e6;
+}
+
+.display {
+    width: 100%;
+    height: 60px;
+    padding: 6px;
+    background: #ffffffd9;
+    border-radius: 12px;
+    border: none;
+    font-size: 30px;
+    text-align: right;
+    margin-bottom: 18px;
+    color: #8a4fff;
+    box-shadow: inset 0 0 8px rgba(0,0,0,0.1);
+}
+
+.history-box {
+    background: #ffffffd9;
+    padding: 15px;
+    border-radius: 14px;
+    margin-bottom: 15px;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.1);
+    color: #8a4fff;
+}
+
+.history-box h3 {
+    margin-bottom: 8px;
+    font-size: 18px;
+    color: #9448c9;
+    text-shadow: 0 0 6px #ffb3e6;
+}
+
+#history-content {
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+button {
+    padding: 20px;
+    border: none;
+    border-radius: 14px;
+    font-size: 20px;
+    cursor: pointer;
+    background: #ffccf2;
+    color: #5b2b8f;
+    transition: .2s;
+    box-shadow: 0 4px 12px rgba(255,150,255,0.5);
+}
+
+button:hover {
+    background: #ffb3eb;
+    transform: scale(1.05);
+}
+
+.op { background: #e0b3ff; color: white; }
+.clear { background: #ff99c8; color: white; }
+.equal { background: #c77dff; color: white; grid-column: span 2; }
+.zero { grid-column: span 2; }
+
+/* ============================
+   FUNDOS PERSONALIZADOS
+   ============================ */
+
+/* FUNDO CALCULADORA */
+body.calc-bg {
+    background-image: url('painel-moranguinho-g-frete-gratis-painel-impresso.webp');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* FUNDO TABUADA */
+body.tabuada-bg {
+    background-image: url('amgs.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+/* 🔥 Fundo do Joguinho */
+body.jogo-bg {
+    background-image: url('fundojogo.webp'); /* ⬅ coloque aqui o nome da sua imagem */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* =============================
+   JOGUINHO DE ADIVINHAÇÃO 🍓🎲
+   ============================= */
+
+.game-box {
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(12px);
+    padding: 35px;
+    width: 350px;
+    border-radius: 25px;
+    margin: 40px auto;
+    text-align: center;
+    color: #8a4fff;
+    box-shadow: 0 0 25px rgba(255,150,255,0.5);
+}
+
+.game-box input {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 15px;
+    margin-top: 10px;
+    font-size: 20px;
+    color: #8a4fff;
+    background: #ffffffdd;
+}
+
+.game-btn {
+    margin-top: 15px;
+    padding: 14px;
+    width: 100%;
+    border: none;
+    border-radius: 15px;
+    background: #ff99e6;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 0 12px #ff69d4;
+    transition: 0.3s;
+}
+
+.game-btn:hover {
+    background: #ff66c4;
+    transform: scale(1.05);
+}
+
+.game-message {
+    margin-top: 12px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #9448c9;
+}
